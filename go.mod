@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/google/go-cmp v0.7.0
 	github.com/pkg/errors v0.9.1
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.38.0
