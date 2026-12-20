@@ -84,3 +84,7 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    # Hold Kubernetes on 0.37.x: 0.38 is not adopted yet. Drop this block to allow 0.38.
+    ignore:
+      - dependency-name: "k8s.io/*"
+        versions: [">= 0.38.0"]
