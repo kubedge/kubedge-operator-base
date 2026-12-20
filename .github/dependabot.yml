@@ -88,3 +88,14 @@ updates:
     ignore:
       - dependency-name: "k8s.io/*"
         versions: [">= 0.38.0"]
+
+  # tools/ is its own module (controller-gen and friends); without this entry its go.mod gets no updates.
+  - package-ecosystem: "gomod"
+    directory: "/tools"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    # Same Kubernetes hold as the root module.
+    ignore:
+      - dependency-name: "k8s.io/*"
+        versions: [">= 0.38.0"]
